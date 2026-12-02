@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="profiles">
+        <item>Ninguna</item>
+        <item>Fútbol</item>
+        <item>Básquetbol</item>
+        <item>Voleibol</item>
+    </string-array>
+</resources>
+
+
+
